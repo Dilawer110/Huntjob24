@@ -11,6 +11,12 @@ export type ApplicationStatus =
   | "offer"
   | "withdrawn"
 export type PaymentMethod = "jazzcash" | "easypaisa" | "paypak" | "sadapay"
+/**
+ * Payment status workflow:
+ * pending  → User has submitted payment details; awaiting admin review.
+ * verified → Admin has confirmed the payment; subscription is activated.
+ * rejected → Admin rejected the submission (wrong amount, invalid receipt, etc.).
+ */
 export type PaymentStatus = "pending" | "verified" | "rejected"
 
 // ─── Table row types ────────────────────────────────────────────────────────

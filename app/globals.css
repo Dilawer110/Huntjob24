@@ -34,7 +34,9 @@
   --radius: 0.5rem;
 }
 
-/* Explicit dark class tokens (mirrors :root for class-based toggling) */
+/* Explicit .dark class tokens mirror :root for class-based dark mode toggling
+   via next-themes. The values are intentionally identical since this app is
+   dark-mode-first; adding a .light variant here would differ. */
 .dark {
   --background: #0F172A;
   --foreground: #F1F5F9;

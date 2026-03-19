@@ -32,7 +32,7 @@ do $$ begin
 exception when duplicate_object then null; end $$;
 
 do $$ begin
-  create type payment_method_type as enum ('jazzcash', 'easypaisa', 'paypak', 'sadapay');
+  create type payment_method as enum ('jazzcash', 'easypaisa', 'paypak', 'sadapay');
 exception when duplicate_object then null; end $$;
 
 do $$ begin
@@ -168,7 +168,7 @@ create table if not exists public.payment_submissions (
   plan           subscription_tier   not null,
   amount         integer             not null,
   currency       text                not null default 'PKR',
-  payment_method payment_method_type not null,
+  payment_method payment_method      not null,
   transaction_id text,
   receipt_url    text,
   status         payment_status      not null default 'pending',

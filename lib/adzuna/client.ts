@@ -22,6 +22,7 @@ export async function fetchAdzunaJobs(params: {
   role?: string
   location?: string
   salary_min?: number
+  salary_max?: number
   page?: number
   country?: string
 }): Promise<AdzunaResponse> {
@@ -36,6 +37,7 @@ export async function fetchAdzunaJobs(params: {
   if (params.role) searchParams.set("what", params.role)
   if (params.location) searchParams.set("where", params.location)
   if (params.salary_min) searchParams.set("salary_min", params.salary_min.toString())
+  if (params.salary_max) searchParams.set("salary_max", params.salary_max.toString())
   if (params.page) searchParams.set("page", params.page.toString())
 
   const url = `${ADZUNA_BASE}/${country}/search/${params.page || 1}?${searchParams.toString()}`

@@ -37,6 +37,12 @@ export interface PaymentSubmission {
   notes?: string
 }
 
+/**
+ * Payment plan definitions with per-method pricing.
+ * NOTE: account_number and account_title are placeholder values.
+ * Replace them with real account details via environment variables
+ * or a CMS before going to production.
+ */
 export const PAYMENT_PLANS: PaymentPlan[] = [
   {
     id: "free",

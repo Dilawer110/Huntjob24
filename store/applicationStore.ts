@@ -31,9 +31,7 @@ export const useApplicationStore = create<ApplicationState & ApplicationActions>
     updateApplicationStatus: (id, status) =>
       set((state) => ({
         applications: state.applications.map((a) =>
-          a.id === id
-            ? { ...a, status, updated_at: new Date().toISOString() }
-            : a
+          a.id === id ? { ...a, status } : a
         ),
       })),
 

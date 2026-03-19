@@ -17,7 +17,7 @@ Scoring guide:
 
 Be concise, specific, and actionable.`
 
-export const COVER_LETTER_SYSTEM_PROMPT = `You are a professional career coach who writes compelling, personalised cover letters.
+export const COVER_LETTER_SYSTEM_PROMPT = `You are a professional career coach who writes compelling, personalized cover letters.
 
 Given the job description and candidate profile, write a cover letter that:
 - Opens with an attention-grabbing hook (not "I am writing to apply for...")

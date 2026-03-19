@@ -17,7 +17,10 @@ export async function createClient() {
             cookiesToSet.forEach(({ name, value, options }) =>
               cookieStore.set(name, value, options)
             )
-          } catch {}
+          } catch {
+            // setAll is called from Server Components where cookies are read-only.
+            // The session refresh in middleware handles the actual cookie writes.
+          }
         },
       },
     }
